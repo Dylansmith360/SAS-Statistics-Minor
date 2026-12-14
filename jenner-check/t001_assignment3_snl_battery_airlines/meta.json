@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_assignment3_snl_battery_airlines",
+  "source_file": "SmithD_Assignment3.sas",
+  "source_blob_sha": "9cba8672abf16532bce4a1b578fb4b94d3766f82",
+  "source_commit": "3c13b2104cee961378faedd441058d34f6d0b690",
+  "notes": "Assignment 3 unmodified: SNL five-timers DATA step with date informats, sort and print, battery-life data with SGPLOT/BOXPLOT, airline price VLINE chart. Inline datalines; autoexec only caps rows."
+}

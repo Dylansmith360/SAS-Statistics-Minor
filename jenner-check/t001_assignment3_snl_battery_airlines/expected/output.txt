@@ -1,0 +1,138 @@
+                                                   The Jenner System               16:47 Monday, December 14, 2026     1
+
+                            Obs    name                  Appearances       First       Fifth
+
+                              1    Buck Henry                 10        01/17/76    11/19/77
+                              2    Steve Martin               15        10/23/76    04/22/78
+                              3    Elliott Gould               6        01/10/76    02/16/80
+                              4    Chevy Chase                 8        02/18/78    12/06/86
+                              5    Candice Bergen              5        11/08/75    05/19/90
+                              6    Tom Hanks                   9        12/14/85    12/08/90
+                              7    Danny DeVito                6        05/15/82    01/09/93
+                              8    John Goodman               13        12/02/89    05/07/94
+                              9    Alec Baldwin               17        04/21/90    12/10/94
+                             10    Bill Murray                 5        03/07/81    02/20/99
+                             11    Christopher Walken          7        01/20/90    05/19/01
+                             12    Drew Barrymore              6        11/20/82    02/03/07
+                             13    Justin Timberlake           5        10/11/03    03/09/13
+                             14    Ben Affleck                 5        02/19/00    05/18/13
+                             15    Tina Fey                    6        02/23/08    12/19/15
+                             16    Scarlett Johansson          5        01/14/06    03/11/17
+                             17    Melissa McCarthy            5        10/01/11    05/13/17
+                             18    Dwayne Johnson              5        03/18/00    05/20/17
+                             19    Jonah Hill                  5        03/15/08    11/03/18
+
+
+                                                   The Jenner System               16:47 Monday, December 14, 2026     2
+
+                                       Obs    name                         Fifth
+
+                                         1    Alec Baldwin          Dec 10, 1994
+                                         2    Steve Martin          Apr 22, 1978
+                                         3    John Goodman           May 7, 1994
+                                         4    Buck Henry            Nov 19, 1977
+                                         5    Tom Hanks              Dec 8, 1990
+                                         6    Chevy Chase            Dec 6, 1986
+                                         7    Christopher Walken    May 19, 2001
+                                         8    Elliott Gould         Feb 16, 1980
+                                         9    Danny DeVito           Jan 9, 1993
+                                        10    Drew Barrymore         Feb 3, 2007
+                                        11    Tina Fey              Dec 19, 2015
+                                        12    Candice Bergen        May 19, 1990
+                                        13    Bill Murray           Feb 20, 1999
+                                        14    Justin Timberlake      Mar 9, 2013
+                                        15    Ben Affleck           May 18, 2013
+                                        16    Scarlett Johansson    Mar 11, 2017
+                                        17    Melissa McCarthy      May 13, 2017
+                                        18    Dwayne Johnson        May 20, 2017
+                                        19    Jonah Hill             Nov 3, 2018
+
+
+                                                   The Jenner System               16:47 Monday, December 14, 2026     3
+
+                                     Obs    name                  years    overflow
+
+                                       1    Steve Martin             1        181
+                                       2    Buck Henry               1        307
+                                       3    Elliott Gould            4         37
+                                       4    John Goodman             4        156
+                                       5    Alec Baldwin             4        233
+                                       6    Tom Hanks                4        359
+                                       7    Melissa McCarthy         5        225
+                                       8    Tina Fey                 7        300
+                                       9    Chevy Chase              8        291
+                                      10    Justin Timberlake        9        150
+                                      11    Jonah Hill              10        233
+                                      12    Danny DeVito            10        240
+                                      13    Scarlett Johansson      11         57
+                                      14    Christopher Walken      11        120
+                                      15    Ben Affleck             13         89
+                                      16    Candice Bergen          14        193
+                                      17    Dwayne Johnson          17         63
+                                      18    Bill Murray             17        350
+                                      19    Drew Barrymore          24         75
+
+
+                                                   The Jenner System               16:47 Monday, December 14, 2026     4
+
+                                                 Obs    brand    hours
+
+                                                  15      A        54
+                                                  16      A        54
+                                                  17      A        54
+                                                  18      B        66
+                                                  19      B        66
+                                                  20      B        51
+                                                  21      B        36
+                                                  22      B        66
+                                                  23      B        81
+                                                  24      B        36
+                                                  25      B        81
+                                                  26      B        66
+                                                  27      B        36
+                                                  28      B        96
+                                                  29      B        66
+                                                  30      B        51
+                                                  31      B        96
+                                                  32      B        66
+                                                  33      B        51
+                                                  34      B        36
+                                                  35      C        44
+                                                  36      C        37
+                                                  37      C        51
+                                                  38      C        44
+                                                  39      C        51
+                                                  40      C        51
+
+
+                          Relation between brand of cellphone and its respective battery life                          5
+                                                                                   16:47 Monday, December 14, 2026
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for hours
+
+brand                 N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+A                    17        24.00        34.00        44.00        54.00        64.00        45.18        12.69
+B                    17        36.00        51.00        66.00        66.00        96.00        61.59        19.68
+C                    17        30.00        37.00        44.00        51.00        65.00        44.41         9.73
+D                    17        33.00        36.00        43.00        45.00        63.00        42.88         7.73
+------------------------------------------------------------------------------------------------------------
+
+                                                                                   16:47 Monday, December 14, 2026     6
+
+                                                                            British
+                                     Obs    season    Delta    Icelandir    Airways
+
+                                       1    Summer     1675       1473        1370
+                                       2    Summer     1435       1206        1252
+                                       3    Summer     1295       1273        1580
+                                       4    Summer     1355       1109        2575
+                                       5    Summer     1586       1078        2275
+                                       6    Fall        969       1050        1287
+                                       7    Fall       1128        970        1460
+                                       8    Fall       1027       1017        1047
+                                       9    Fall       1157        997        1274
+                                      10    Fall       1230        991        1195
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_projectc_region_summary",
+  "source_file": "Team12ProjectC (1).sas",
+  "source_blob_sha": "2b2ac1972da0072b066bc0aa0eaf8c5d306768a8",
+  "source_commit": "3c13b2104cee961378faedd441058d34f6d0b690",
+  "notes": "Fragment of the project C script from the inline region summary DATA step through the region-level SGPLOT bar charts and scatter plots with fit lines; the CSV import steps earlier in the file are not part of this bundle. Script text unmodified."
+}

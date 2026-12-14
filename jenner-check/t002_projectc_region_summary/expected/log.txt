@@ -1,0 +1,130 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data EconfreeipRegion;
+4          length Region $ 35;
+5          input Region $ Penetration Wealth Population Freedomrank;
+6          infile datalines delimiter=',';
+7          datalines;
+14         ;
+15         run;
+
+NOTE: The data set WORK.ECONFREEIPREGION has 6 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16
+17         /*Scatterplots of variables per region*/
+18
+19         proc sgplot data=econfreeipregion;
+20         	vbar region /response=population
+21         	fillattrs=(color=red)
+22         	          transparency=.5
+23         	          barwidth=.6;
+24         run;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.17 seconds
+      cpu time            0.15 seconds
+      
+
+25
+26
+27         proc sgplot data=econfreeipregion;
+28         	vbar freedomRank /response= wealth
+29         	fillattrs=(color=green)
+30         	          transparency=.5
+31         	          barwidth=.6;
+32         run;
+NOTE: Listing image output written to ./ods_output/sgplot1.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.07 seconds
+      cpu time            0.07 seconds
+      
+
+33
+34         proc sgplot data=econfreeipregion;
+35         	vbar Region /response= wealth
+36         	fillattrs=(color=green)
+37         	          transparency=.5
+38         	          barwidth=.6;
+39         run;
+NOTE: Listing image output written to ./ods_output/sgplot2.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.11 seconds
+      cpu time            0.11 seconds
+      
+
+40
+41         proc sgplot data=econfreeipregion;
+42         	vbar region /response=Penetration
+43         	fillattrs=(color=purple)
+44         	          transparency=.5
+45         	          barwidth=.6;
+46         run;
+NOTE: Listing image output written to ./ods_output/sgplot3.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.12 seconds
+      cpu time            0.12 seconds
+      
+
+47
+48         proc sgplot data= econfreeipregion;
+49         	vbar region / response= FreedomRank;
+50         run;
+NOTE: Listing image output written to ./ods_output/sgplot4.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.11 seconds
+      cpu time            0.11 seconds
+      
+
+51
+52         proc sort data=econfreeipregion;
+53         by freedomrank;
+54         run;
+NOTE: There were 6 observations read from the data set WORK.ECONFREEIPREGION.
+NOTE: The data set WORK.ECONFREEIPREGION has 6 observations and 5 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+55
+56
+57         proc sgplot data=econfreeipregion;
+58         scatter x=FreedomRank  y=Penetration /markerattrs=(symbol=square);
+59         reg x=FreedomRank  y=Penetration;
+60         run;
+NOTE: Listing image output written to ./ods_output/sgplot5.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.10 seconds
+      cpu time            0.10 seconds
+      
+
+61
+62
+63         proc sgplot data=econfreeipregion;
+64         scatter x=wealth  y=Penetration /markerattrs=(symbol=square);
+65         reg x=wealth y=Penetration;
+66         run;
+NOTE: Listing image output written to ./ods_output/sgplot6.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.08 seconds
+      cpu time            0.08 seconds
+      
+
+67
+68
+69         proc sgplot data=econfreeipregion;
+70         scatter x=freedomrank  y=wealth /markerattrs=(symbol=square);
+71         reg x=freedomrank y=wealth;
+72         run;
+NOTE: Listing image output written to ./ods_output/sgplot7.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.08 seconds
+      cpu time            0.08 seconds
+      
+
+73
