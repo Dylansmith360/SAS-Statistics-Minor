@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-14T16:48:10.878808Z",
+  "_captured_run_id": "r_85f97e71a3ec42eba01c5e272721c4ef",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SNL5_TIMERS has 19 observations and 4 variables.",
+    "NOTE: The data set WORK.BAT has 68 observations and 2 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

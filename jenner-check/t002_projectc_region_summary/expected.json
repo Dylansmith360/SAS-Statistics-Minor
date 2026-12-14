@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-14T16:48:10.884132Z",
+  "_captured_run_id": "r_47cf0543afb34221b3ed730ef700cbe9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.ECONFREEIPREGION has 6 observations and 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
